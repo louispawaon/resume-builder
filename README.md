@@ -20,6 +20,16 @@ npx skills add /path/to/resume-builder --skill resume-builder
 
 Add `--global` to install for your user account. Add `--list` to preview the skills at a source without installing. [Skills CLI commands](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
 
+### Updates and releases
+
+Update the installed skill in the same scope where you installed it.
+
+```sh
+npx skills update resume-builder
+```
+
+Use `--global` for a user-wide install. The repository's default branch, `main`, is the stable channel for installs and updates from the unpinned GitHub command above. Version tags mark release snapshots. To install a specific snapshot, pin its tag, for example `npx skills add 'louispawaon/resume-builder#v0.1.0'`. [Skills CLI update reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-update)
+
 ### Manual installation
 
 Copy or import the `resume-builder` folder using your host's skill discovery mechanism. Keep `SKILL.md` and `references/` together. The same folder follows the [Agent Skills specification](https://agentskills.io/specification).
